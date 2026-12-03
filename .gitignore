@@ -1,0 +1,10 @@
+# Build artifacts
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Keep publish/GUH_VIETKEY.exe tracked for direct download
+!publish/
+!publish/GUH_VIETKEY.exe

@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>GUH_VIETKEY</AssemblyName>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Assets\UniKeySmart.ico</ApplicationIcon>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <RetainVMGarbageCollection>false</RetainVMGarbageCollection>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\UniKeySmart.ico" />
+    <Resource Include="Assets\hud\01_frame_top.png" />
+    <Resource Include="Assets\hud\01_frame_mid.png" />
+    <Resource Include="Assets\hud\01_frame_bot.png" />
+    <Resource Include="Assets\hud\02_status_switch_bg.png" />
+    <Resource Include="..\images\03_quick_block_button.png" Link="Assets\hud\03_quick_block_button.png" />
+    <Resource Include="..\images\04_choose_running_app_button.png" Link="Assets\hud\04_choose_running_app_button.png" />
+    <Resource Include="..\images\05_choose_exe_button.png" Link="Assets\hud\05_choose_exe_button.png" />
+    <Resource Include="..\images\06_add_button.png" Link="Assets\hud\06_add_button.png" />
+    <Resource Include="..\images\08_remove_button.png" Link="Assets\hud\08_remove_button.png" />
+    <Resource Include="..\images\09_hide_to_tray_button.png" Link="Assets\hud\09_hide_to_tray_button.png" />
+    <Resource Include="..\images\10_exit_button.png" Link="Assets\hud\10_exit_button.png" />
+  </ItemGroup>
+
+</Project>
